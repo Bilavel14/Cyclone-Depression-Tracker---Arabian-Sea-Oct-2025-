@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8a1032bb96fac43348698e47feb0c5f7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8a1032bb96fac43348698e47feb0c5f7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8a1032bb96fac43348698e47feb0c5f7 = L.map(
+                "map_8a1032bb96fac43348698e47feb0c5f7",
+                {
+                    center: [20.0, 67.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e3880a40af170bb77f6a4711e119179b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e3880a40af170bb77f6a4711e119179b.addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var poly_line_aa690b0ba8b6c8998179bbb9a92004ce = L.polyline(
+                [[14.5, 66.0], [15.2, 66.5]],
+                {"bubblingMouseEvents": true, "color": "#00bfff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00bfff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var poly_line_336cd2950ba6068acc9a9790cf0d6b55 = L.polyline(
+                [[15.2, 66.5], [15.8, 66.8]],
+                {"bubblingMouseEvents": true, "color": "#0099ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0099ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var poly_line_fde9d1b83e01eed58f8acdf53f182595 = L.polyline(
+                [[15.8, 66.8], [16.3, 67.0]],
+                {"bubblingMouseEvents": true, "color": "#0077be", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0077be", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var poly_line_4e2ea9711cad77e7e066e4d31c4d08dd = L.polyline(
+                [[16.3, 67.0], [16.7, 67.3]],
+                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff6600", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var marker_838d51df1c858f57679d29cf553bf03d = L.marker(
+                [14.5, 66.0],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var icon_cccd18d5036eaf4a745833df5003f902 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c1b031196617e028ba7a82bc1ecaacd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e3fe62fa16ab3f16c58994ac5a452f1 = $(`<div id="html_3e3fe62fa16ab3f16c58994ac5a452f1" style="width: 100.0%; height: 100.0%;">Cyclone Origin (Bay of Bengal remnant)</div>`)[0];
+                popup_2c1b031196617e028ba7a82bc1ecaacd.setContent(html_3e3fe62fa16ab3f16c58994ac5a452f1);
+            
+        
+
+        marker_838d51df1c858f57679d29cf553bf03d.bindPopup(popup_2c1b031196617e028ba7a82bc1ecaacd)
+        ;
+
+        
+    
+    
+                marker_838d51df1c858f57679d29cf553bf03d.setIcon(icon_cccd18d5036eaf4a745833df5003f902);
+            
+    
+            var circle_marker_93ae5383b559b760b7a7df52731c970d = L.circleMarker(
+                [16.7, 67.3],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+        var popup_3e701b8a661b7cd9541d1a5a60b85fed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14dea192420935429f9060982845651b = $(`<div id="html_14dea192420935429f9060982845651b" style="width: 100.0%; height: 100.0%;"><b>Cyclone Depression – Arabian Sea (Oct 2025)</b><br>Depression – stationary; shifting NNE in 48 h<br>Last Position: 16.7° N, 67.3° E</div>`)[0];
+                popup_3e701b8a661b7cd9541d1a5a60b85fed.setContent(html_14dea192420935429f9060982845651b);
+            
+        
+
+        circle_marker_93ae5383b559b760b7a7df52731c970d.bindPopup(popup_3e701b8a661b7cd9541d1a5a60b85fed)
+        ;
+
+        
+    
+    
+            var circle_a0bc1969e88f0d2d80d790b740ab89fc = L.circle(
+                [16.7, 67.3],
+                {"bubblingMouseEvents": true, "color": "#3cb371", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3cb371", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.6, "radius": 100000, "stroke": true, "weight": 2}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var circle_f1f55f8caae6c9505d9453105b5981d4 = L.circle(
+                [16.7, 67.3],
+                {"bubblingMouseEvents": true, "color": "#ff8c00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff8c00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.6, "radius": 200000, "stroke": true, "weight": 2}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var circle_abac7ce78aeb583ec8567b6dc9a65452 = L.circle(
+                [16.7, 67.3],
+                {"bubblingMouseEvents": true, "color": "#9370db", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#9370db", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.6, "radius": 300000, "stroke": true, "weight": 2}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var marker_7f92cc65fd5b32cf2851d1729433c209 = L.marker(
+                [24.9, 67.0],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var icon_70d8cf0b26bbc3618a5eb9c7b6acc86b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4321dc9a6bd4eb5be0d892d67b181fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_919c2803fbbdea7dba5eed5226e34a37 = $(`<div id="html_919c2803fbbdea7dba5eed5226e34a37" style="width: 100.0%; height: 100.0%;"><b>Karachi</b></div>`)[0];
+                popup_c4321dc9a6bd4eb5be0d892d67b181fc.setContent(html_919c2803fbbdea7dba5eed5226e34a37);
+            
+        
+
+        marker_7f92cc65fd5b32cf2851d1729433c209.bindPopup(popup_c4321dc9a6bd4eb5be0d892d67b181fc)
+        ;
+
+        
+    
+    
+                marker_7f92cc65fd5b32cf2851d1729433c209.setIcon(icon_70d8cf0b26bbc3618a5eb9c7b6acc86b);
+            
+    
+            var marker_07715f180679f0374bbd605d6928bdd3 = L.marker(
+                [19.0, 72.8],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var icon_772d494f7c86e9c7f2e13d78bb1d99be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_172bf33b94d2d8af1889602f56130de2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e81703a380ca0036679f2ad2b58acca = $(`<div id="html_5e81703a380ca0036679f2ad2b58acca" style="width: 100.0%; height: 100.0%;"><b>Mumbai</b></div>`)[0];
+                popup_172bf33b94d2d8af1889602f56130de2.setContent(html_5e81703a380ca0036679f2ad2b58acca);
+            
+        
+
+        marker_07715f180679f0374bbd605d6928bdd3.bindPopup(popup_172bf33b94d2d8af1889602f56130de2)
+        ;
+
+        
+    
+    
+                marker_07715f180679f0374bbd605d6928bdd3.setIcon(icon_772d494f7c86e9c7f2e13d78bb1d99be);
+            
+    
+            var marker_f9c99619ad969e56e4711a9c30689c31 = L.marker(
+                [20.9, 70.4],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var icon_fd3888d96d2b384d4c380012be3bd988 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c68856d4e70d4f48534d5d121ce600b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c57a21b3b93c6946c1716fd40fd808d = $(`<div id="html_3c57a21b3b93c6946c1716fd40fd808d" style="width: 100.0%; height: 100.0%;"><b>Veraval</b></div>`)[0];
+                popup_c68856d4e70d4f48534d5d121ce600b6.setContent(html_3c57a21b3b93c6946c1716fd40fd808d);
+            
+        
+
+        marker_f9c99619ad969e56e4711a9c30689c31.bindPopup(popup_c68856d4e70d4f48534d5d121ce600b6)
+        ;
+
+        
+    
+    
+                marker_f9c99619ad969e56e4711a9c30689c31.setIcon(icon_fd3888d96d2b384d4c380012be3bd988);
+            
+    
+            var marker_41ca7a95f1b397079eaa15ad1c8121ef = L.marker(
+                [15.5, 73.8],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var icon_2843677a4be461ab7513bea28ae5361a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46cfa8881dda6c7931fd94c1559d222f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4e8992a7309e0d370f5113aabc14279 = $(`<div id="html_d4e8992a7309e0d370f5113aabc14279" style="width: 100.0%; height: 100.0%;"><b>Panjim</b></div>`)[0];
+                popup_46cfa8881dda6c7931fd94c1559d222f.setContent(html_d4e8992a7309e0d370f5113aabc14279);
+            
+        
+
+        marker_41ca7a95f1b397079eaa15ad1c8121ef.bindPopup(popup_46cfa8881dda6c7931fd94c1559d222f)
+        ;
+
+        
+    
+    
+                marker_41ca7a95f1b397079eaa15ad1c8121ef.setIcon(icon_2843677a4be461ab7513bea28ae5361a);
+            
+    
+            var marker_8aa5b70d257b81b7485cf5c778e2d73d = L.marker(
+                [27.0, 62.0],
+                {
+}
+            ).addTo(map_8a1032bb96fac43348698e47feb0c5f7);
+        
+    
+            var div_icon_6161e8a0f67612057a1ebf5a2df5b652 = L.divIcon({
+  "html": "\n\u003cdiv style=\"background-color:#112B47;color:#fff;padding:15px;border-radius:10px;width:340px;box-shadow:0 0 10px rgba(0,0,0,0.5);\"\u003e\n  \u003ch4 style=\u0027margin-top:0;color:#57c7ff\u0027\u003eCyclone Depression \u2013 Arabian Sea (Oct 2025)\u003c/h4\u003e\n  \u003cp\u003e\u003cb\u003eStatus:\u003c/b\u003e Depression \u2013 stationary; shifting NNE in 48 h\u003c/p\u003e\n  \u003cp\u003e\u003cb\u003eMax Sustained:\u003c/b\u003e 40 km/h \u0026nbsp;\u0026nbsp; \u003cb\u003eMax Gust:\u003c/b\u003e 50 km/h\u003c/p\u003e\n  \u003cp\u003e\u003cb\u003eDistance from Karachi:\u003c/b\u003e 908.4 km\u003c/p\u003e\n  \u003cp style=\u0027color:#FFD700;\u0027\u003e\n     \ud83c\udf0a Rough seas (3\u20134 m) \u003cbr\u003e\n     \ud83c\udf27\ufe0f Light\u2013moderate rain expected in coastal Sindh \u0026 Balochistan \u003cbr\u003e\n     \ud83d\udeab No direct landfall threat\n  \u003c/p\u003e\n  \u003cp style=\u0027font-size:0.9em;color:#9eeaff;\u0027\u003eTracking from Bay of Bengal remnants \u2192 Arabian Sea depression \u2192 NNE drift.\u003c/p\u003e\n\u003c/div\u003e\n",
+  "className": "empty",
+});
+        
+    
+                marker_8aa5b70d257b81b7485cf5c778e2d73d.setIcon(div_icon_6161e8a0f67612057a1ebf5a2df5b652);
+            
+</script>
+</html>
